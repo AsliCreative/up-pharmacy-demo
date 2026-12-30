@@ -88,3 +88,7 @@ update `websiteUrl` in `PHARMACY_CONFIG`.
 
 ---
 Website designed & developed by [AsliCreative](https://aslicreative.in).
+
+
+## Shopping experience
+Medicine product grid with photos, quantity steppers, enquiry cart drawer with badge, toast, and WhatsApp enquiry message (name + phone optional). Product photos load from Unsplash; local copies are in `assets/products/` in the full project ZIP. Files are separate: `index.html`, `styles.css`, `script.js`, `assets/`.
