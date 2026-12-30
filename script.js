@@ -21,30 +21,30 @@ const PHARMACY_CONFIG = {
   stockUpdated: "28 December 2026",
   defaultLanguage: "en",
   stock: [
-    { name: "Paracetamol 650mg", generic: "Paracetamol", pack: "Strip of 15 tablets", cat: "fever", avail: "in", img: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&q=80&auto=format&fit=crop" },
-    { name: "Ibuprofen 400mg", generic: "Ibuprofen", pack: "Strip of 10 tablets", cat: "fever", avail: "in", img: "https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&q=80&auto=format&fit=crop" },
-    { name: "Diclofenac Gel 30g", generic: "Diclofenac Diethylamine", pack: "Tube 30g", cat: "fever", avail: "low", img: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&q=80&auto=format&fit=crop" },
-    { name: "ORS Powder", generic: "Oral Rehydration Salts", pack: "Sachet 21.8g", cat: "fever", avail: "in", img: "https://images.unsplash.com/photo-1584362917165-526a968579e8?w=600&q=80&auto=format&fit=crop" },
-    { name: "Cetirizine 10mg", generic: "Cetirizine Hydrochloride", pack: "Strip of 10 tablets", cat: "cold", avail: "in", img: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=600&q=80&auto=format&fit=crop" },
-    { name: "Cough Syrup 100ml", generic: "Ambroxol + Guaifenesin", pack: "Bottle 100ml", cat: "cold", avail: "in", img: "https://images.unsplash.com/photo-1628771065518-0d82f1938462?w=600&q=80&auto=format&fit=crop" },
-    { name: "Steam Inhalation Capsules", generic: "Menthol + Eucalyptus Oil", pack: "Strip of 10 capsules", cat: "cold", avail: "low", img: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&q=80&auto=format&fit=crop" },
-    { name: "Nasal Drops 10ml", generic: "Xylometazoline 0.1%", pack: "Bottle 10ml", cat: "cold", avail: "in", img: "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=600&q=80&auto=format&fit=crop" },
-    { name: "Metformin 500mg", generic: "Metformin Hydrochloride", pack: "Strip of 20 tablets", cat: "diabetes", avail: "in", img: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&q=80&auto=format&fit=crop" },
-    { name: "Glimepiride 2mg", generic: "Glimepiride", pack: "Strip of 15 tablets", cat: "diabetes", avail: "in", img: "https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&q=80&auto=format&fit=crop" },
-    { name: "Glucometer Strips", generic: "Blood Glucose Test Strips", pack: "Pack of 50 strips", cat: "diabetes", avail: "low", img: "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=600&q=80&auto=format&fit=crop" },
-    { name: "Insulin Syringes", generic: "U-40 Insulin Syringe", pack: "Pack of 10", cat: "diabetes", avail: "in", img: "https://images.unsplash.com/photo-1584362917165-526a968579e8?w=600&q=80&auto=format&fit=crop" },
-    { name: "Amlodipine 5mg", generic: "Amlodipine Besylate", pack: "Strip of 15 tablets", cat: "bp", avail: "in", img: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=600&q=80&auto=format&fit=crop" },
-    { name: "Telmisartan 40mg", generic: "Telmisartan", pack: "Strip of 15 tablets", cat: "bp", avail: "in", img: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&q=80&auto=format&fit=crop" },
-    { name: "Atorvastatin 10mg", generic: "Atorvastatin Calcium", pack: "Strip of 15 tablets", cat: "bp", avail: "low", img: "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=600&q=80&auto=format&fit=crop" },
-    { name: "Aspirin 75mg", generic: "Acetylsalicylic Acid", pack: "Strip of 14 tablets", cat: "bp", avail: "in", img: "https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&q=80&auto=format&fit=crop" },
-    { name: "Vitamin D3 60K", generic: "Cholecalciferol", pack: "Strip of 4 capsules", cat: "vitamins", avail: "in", img: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&q=80&auto=format&fit=crop" },
-    { name: "Multivitamin Tablets", generic: "Multivitamin + Minerals", pack: "Bottle of 30 tablets", cat: "vitamins", avail: "in", img: "https://images.unsplash.com/photo-1628771065518-0d82f1938462?w=600&q=80&auto=format&fit=crop" },
-    { name: "Calcium + Vitamin D3", generic: "Calcium Carbonate + D3", pack: "Strip of 15 tablets", cat: "vitamins", avail: "in", img: "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?w=600&q=80&auto=format&fit=crop" },
-    { name: "Iron + Folic Acid", generic: "Ferrous Ascorbate + Folic Acid", pack: "Strip of 15 tablets", cat: "vitamins", avail: "low", img: "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?w=600&q=80&auto=format&fit=crop" },
-    { name: "Antiseptic Liquid 250ml", generic: "Chloroxylenol", pack: "Bottle 250ml", cat: "firstaid", avail: "in", img: "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=600&q=80&auto=format&fit=crop" },
-    { name: "Adhesive Bandages", generic: "Sterile Adhesive Dressing", pack: "Pack of 20", cat: "firstaid", avail: "in", img: "https://images.unsplash.com/photo-1584634731339-252c581abfc5?w=600&q=80&auto=format&fit=crop" },
-    { name: "Cotton Roll 100g", generic: "Absorbent Cotton Wool", pack: "Roll 100g", cat: "firstaid", avail: "in", img: "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=600&q=80&auto=format&fit=crop" },
-    { name: "Digital Thermometer", generic: "Clinical Thermometer", pack: "Single unit", cat: "firstaid", avail: "low", img: "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=600&q=80&auto=format&fit=crop" }
+    { name: "Paracetamol 650mg", generic: "Paracetamol", pack: "Strip of 15 tablets", cat: "fever", avail: "in", img: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Ibuprofen 400mg", generic: "Ibuprofen", pack: "Strip of 10 tablets", cat: "fever", avail: "in", img: "https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Diclofenac Gel 30g", generic: "Diclofenac Diethylamine", pack: "Tube 30g", cat: "fever", avail: "low", img: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "ORS Powder", generic: "Oral Rehydration Salts", pack: "Sachet 21.8g", cat: "fever", avail: "in", img: "https://images.unsplash.com/photo-1584362917165-526a968579e8?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Cetirizine 10mg", generic: "Cetirizine Hydrochloride", pack: "Strip of 10 tablets", cat: "cold", avail: "in", img: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Cough Syrup 100ml", generic: "Ambroxol + Guaifenesin", pack: "Bottle 100ml", cat: "cold", avail: "in", img: "https://images.unsplash.com/photo-1628771065518-0d82f1938462?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Steam Inhalation Capsules", generic: "Menthol + Eucalyptus Oil", pack: "Strip of 10 capsules", cat: "cold", avail: "low", img: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Nasal Drops 10ml", generic: "Xylometazoline 0.1%", pack: "Bottle 10ml", cat: "cold", avail: "in", img: "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Metformin 500mg", generic: "Metformin Hydrochloride", pack: "Strip of 20 tablets", cat: "diabetes", avail: "in", img: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Glimepiride 2mg", generic: "Glimepiride", pack: "Strip of 15 tablets", cat: "diabetes", avail: "in", img: "https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Glucometer Strips", generic: "Blood Glucose Test Strips", pack: "Pack of 50 strips", cat: "diabetes", avail: "low", img: "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Insulin Syringes", generic: "U-40 Insulin Syringe", pack: "Pack of 10", cat: "diabetes", avail: "in", img: "https://images.unsplash.com/photo-1584362917165-526a968579e8?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Amlodipine 5mg", generic: "Amlodipine Besylate", pack: "Strip of 15 tablets", cat: "bp", avail: "in", img: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Telmisartan 40mg", generic: "Telmisartan", pack: "Strip of 15 tablets", cat: "bp", avail: "in", img: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Atorvastatin 10mg", generic: "Atorvastatin Calcium", pack: "Strip of 15 tablets", cat: "bp", avail: "low", img: "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Aspirin 75mg", generic: "Acetylsalicylic Acid", pack: "Strip of 14 tablets", cat: "bp", avail: "in", img: "https://images.unsplash.com/photo-1550572017-edd951b55104?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Vitamin D3 60K", generic: "Cholecalciferol", pack: "Strip of 4 capsules", cat: "vitamins", avail: "in", img: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Multivitamin Tablets", generic: "Multivitamin + Minerals", pack: "Bottle of 30 tablets", cat: "vitamins", avail: "in", img: "https://images.unsplash.com/photo-1628771065518-0d82f1938462?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Calcium + Vitamin D3", generic: "Calcium Carbonate + D3", pack: "Strip of 15 tablets", cat: "vitamins", avail: "in", img: "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Iron + Folic Acid", generic: "Ferrous Ascorbate + Folic Acid", pack: "Strip of 15 tablets", cat: "vitamins", avail: "low", img: "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Antiseptic Liquid 250ml", generic: "Chloroxylenol", pack: "Bottle 250ml", cat: "firstaid", avail: "in", img: "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Adhesive Bandages", generic: "Sterile Adhesive Dressing", pack: "Pack of 20", cat: "firstaid", avail: "in", img: "https://images.unsplash.com/photo-1584634731339-252c581abfc5?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Cotton Roll 100g", generic: "Absorbent Cotton Wool", pack: "Roll 100g", cat: "firstaid", avail: "in", img: "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=600&h=600&q=80&auto=format&fit=crop" },
+    { name: "Digital Thermometer", generic: "Clinical Thermometer", pack: "Single unit", cat: "firstaid", avail: "low", img: "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=600&h=600&q=80&auto=format&fit=crop" }
   ]
 };
 
@@ -319,7 +319,7 @@ function renderStock() {
     const inCart = enquiry[item.name] || 0;
     const qty = inCart || pendingQty[item.name] || 1;
     return '<article class="stock-item product-card">' +
-      '<div class="product-card__media"><img src="' + item.img + '" alt="' + item.name + '" loading="lazy" width="600" height="450">' +
+      '<div class="product-card__media"><img src="' + item.img + '" alt="' + item.name + '" loading="lazy" width="600" height="600">' +
       '<span class="avail avail--' + item.avail + ' product-card__badge">' + (item.avail === "in" ? t("inStock") : t("lowStock")) + "</span></div>" +
       '<div class="product-card__body"><span class="cat-tag">' + t("cat_" + item.cat) + "</span>" +
       "<h3>" + item.name + '</h3><p class="generic">' + item.generic + "</p>" +
